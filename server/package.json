@@ -27,5 +27,9 @@
     "@types/html-minifier": "^4.0.6",
     "@types/node": "^25.9.3",
     "typescript": "^6.0.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true,
+    "fsevents@2.3.3": true
   }
 }

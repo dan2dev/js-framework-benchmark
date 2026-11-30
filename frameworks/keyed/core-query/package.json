@@ -1,0 +1,21 @@
+{
+  "name": "js-framework-benchmark-core-query",
+  "version": "0.1.0",
+  "description": "core-query benchmark",
+  "type": "module",
+  "js-framework-benchmark": {
+    "frameworkVersion": "0.1.0",
+    "frameworkHomeURL": "https://github.com/dan2dev/core-query",
+    "language": "JavaScript"
+  },
+  "scripts": {
+    "dev": "esbuild src/main.js --bundle --outfile=dist/main.js --sourcemap",
+    "build-prod": "esbuild src/main.js --bundle --minify --outfile=dist/main.js"
+  },
+  "dependencies": {
+    "core-query": "file:../../../../../corequery-specs/core-query/packages/core-query"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
