@@ -1,0 +1,24 @@
+{
+  "name": "js-framework-benchmark-nuclo-perf",
+  "version": "0.1.0",
+  "description": "Nuclo benchmark",
+  "type": "module",
+  "js-framework-benchmark": {
+    "frameworkVersion": "0.3.51-perf",
+    "frameworkHomeURL": "https://nuclo.dev/",
+    "language": "TypeScript"
+  },
+  "scripts": {
+    "dev": "node_modules/.bin/esbuild src/main.ts --bundle --outfile=dist/bundle.js --sourcemap",
+    "build-prod": "node_modules/.bin/esbuild src/main.ts --bundle --minify --define:__NUCLO_STYLE__=false --outfile=dist/bundle.js"
+  },
+  "dependencies": {
+    "nuclo": "file:../../../../nuclo/packages/nuclo-core"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  },
+  "allowScripts": {
+    "esbuild@0.24.2": true
+  }
+}

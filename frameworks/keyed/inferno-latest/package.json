@@ -1,0 +1,41 @@
+{
+  "name": "js-framework-benchmark-inferno-latest",
+  "version": "1.0.0",
+  "description": "Benchmark for inferno framework",
+  "js-framework-benchmark": {
+    "frameworkVersionFromPackage": "inferno",
+    "frameworkHomeURL": "https://github.com/infernojs/inferno",
+    "language": "JavaScript",
+    "repoURL": "https://github.com/infernojs/inferno"
+  },
+  "scripts": {
+    "dev": "rollup -c",
+    "build-prod": "rollup -c --environment production"
+  },
+  "keywords": [
+    "ractive"
+  ],
+  "type": "module",
+  "author": "Stefan Krause",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/krausest/js-framework-benchmark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krausest/js-framework-benchmark.git"
+  },
+  "devDependencies": {
+    "@babel/core": "8.0.6",
+    "@babel/preset-env": "8.0.6",
+    "@rollup/plugin-alias": "^6.0.0",
+    "@rollup/plugin-babel": "^7.1.0",
+    "@rollup/plugin-terser": "^1.0.0",
+    "babel-plugin-inferno": "10.0.0",
+    "rollup": "4.64.0",
+    "rollup-plugin-commonjs": "10.1.0",
+    "rollup-plugin-node-resolve": "5.2.0",
+    "rollup-plugin-replace": "2.2.0"
+  },
+  "dependencies": {
+    "inferno": "10.0.1"
+  }
+}
